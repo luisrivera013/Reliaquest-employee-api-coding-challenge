@@ -7,7 +7,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-
 /**
  * Please <b>do not</b> modify this interface. If you believe there's a bug or the API contract does not align with our
  * mock web server... that is intentional. Good luck!
